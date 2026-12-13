@@ -1,0 +1,5 @@
+# ids of catalog entries (drops.tsv) detected from the inventory because the server sends no chat message
+# "<id> only" = the server DOES send a chat message for it, but the animation must come from the inventory pickup alone
+summoning_eye only
+emperors_skull
+dark_candy

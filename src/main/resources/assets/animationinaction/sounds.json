@@ -1,0 +1,8 @@
+{
+  "rare_drop": {
+    "category": "master",
+    "sounds": [
+      { "name": "rare_drop", "stream": false }
+    ]
+  }
+}
