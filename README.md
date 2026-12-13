@@ -16,7 +16,7 @@ I will make sure that your dopamine receptors actually pump dopamine when you dr
 
 
 ## Download 
-[Click Here]()
+[Click Here](https://github.com/HlwArtic/AnimationInAction-1.8.9/releases/download/AIA/AnimationInAction.jar)
 Place it in your mods folder :D
 
 
