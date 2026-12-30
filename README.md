@@ -22,6 +22,12 @@ I will make sure that your dopamine receptors actually pump dopamine when you dr
 [CurseForge](https://www.curseforge.com/members/coldpillows/projects)
 
 
+<img width="1440" height="900" alt="Screenshot 2026-12-30 at 8 57 14 AM" src="https://github.com/user-attachments/assets/1d8cf081-26d3-4a13-a3f5-35a85a5f3097" />
+<img width="1440" height="900" alt="Screenshot 2026-12-30 at 8 42 46 AM" src="https://github.com/user-attachments/assets/5ce9a8cf-4559-42ba-9fbb-9bf4ea0ad468" />
+<img width="1440" height="900" alt="Screenshot 2026-12-30 at 8 56 32 AM" src="https://github.com/user-attachments/assets/97e08e7e-12d6-4bcb-8003-8419b6a421d0" />
+<img width="1440" height="900" alt="Screenshot 2026-12-30 at 8 56 59 AM" src="https://github.com/user-attachments/assets/86c9b04a-e642-40d7-80d1-325e84b5efdc" />
+
+
 ## Note That:
 --> The mod is primarily built for Fakepixel 1.8.9 Forge.       
 --> Some drops like dragon armours, some mining/fishing items are not thoroughly tested, hit my dms on dc (wolfcut_shwty) if you face any missing item animation with the log file or via /aia debug
