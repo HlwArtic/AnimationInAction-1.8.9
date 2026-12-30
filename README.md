@@ -25,4 +25,7 @@ I will make sure that your dopamine receptors actually pump dopamine when you dr
 --> The mod is primarily built for Fakepixel 1.8.9 Forge.       
 --> Some drops like dragon armours, some mining/fishing items are not thoroughly tested, hit my dms on dc (wolfcut_shwty) if you face any missing item animation with the log file or via /aia debug
 
+Do not download the jar file from the actions tab or source file from this repo- currently they are not up to date 
+Use the download link given above OR install it from the 'release' tab
+
 
