@@ -22,10 +22,12 @@ I will make sure that your dopamine receptors actually pump dopamine when you dr
 [CurseForge](https://www.curseforge.com/members/coldpillows/projects)
 
 
-<img width="1440" height="900" alt="Screenshot 2026-12-30 at 8 57 14 AM" src="https://github.com/user-attachments/assets/1d8cf081-26d3-4a13-a3f5-35a85a5f3097" />
+
 <img width="1440" height="900" alt="Screenshot 2026-12-30 at 8 42 46 AM" src="https://github.com/user-attachments/assets/5ce9a8cf-4559-42ba-9fbb-9bf4ea0ad468" />
 <img width="1440" height="900" alt="Screenshot 2026-12-30 at 8 56 32 AM" src="https://github.com/user-attachments/assets/97e08e7e-12d6-4bcb-8003-8419b6a421d0" />
-<img width="1440" height="900" alt="Screenshot 2026-12-30 at 8 56 59 AM" src="https://github.com/user-attachments/assets/86c9b04a-e642-40d7-80d1-325e84b5efdc" />
+<img width="1440" height="900" alt="Screenshot 2026-12-30 at 9 00 05 AM" src="https://github.com/user-attachments/assets/e51c46db-9785-40ff-8802-f2c9232fd626" />
+<img width="1440" height="900" alt="Screenshot 2026-12-30 at 9 00 29 AM" src="https://github.com/user-attachments/assets/f5728637-b986-4372-a65c-7ee1a1b96d84" />
+
 
 
 ## Note That:
