@@ -4,7 +4,7 @@ I will make sure that your dopamine receptors actually pump dopamine when you dr
 
 
 ## Features
-1. 200+ items (slayers, dungeons, dragon armours, fishing, farming, mining, dyes, pets and more) have their own animation.
+1. 230+ items (slayers, dungeons, dragon armours, fishing, farming, mining, dyes, pets and more) have their own animation.
 2. Every item animation can be toggled based on your liking (dyes and dragon armours have a common toggle)
 3. The item pops up with a custom sound (sound inspired from subway surfers mystery box opening sound)
 4. A pasted fake drop message OR other players drops doesn’t trigger the animation for you, ONLY YOURS <3
@@ -16,8 +16,9 @@ I will make sure that your dopamine receptors actually pump dopamine when you dr
 
 
 ## Download 
-[Click Here](https://github.com/HlwArtic/AnimationInAction-1.8.9/releases/download/AIA/AnimationInAction.jar)
-Place it in your mods folder :D
+[Click Here](https://github.com/HlwArtic/AnimationInAction-1.8.9/releases/download/AIA/AnimationInAction-1.8.9.jar)
+
+[CurseForge](https://www.curseforge.com/members/coldpillows/projects)
 
 
 ## Note That:
