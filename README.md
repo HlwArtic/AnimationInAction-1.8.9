@@ -5,7 +5,7 @@ I will make sure that your dopamine receptors actually pump dopamine when you dr
 
 ## Features
 1. 230+ items (slayers, dungeons, dragon armours, fishing, farming, mining, dyes, pets and more) have their own animation.
-2. Just ring drops? No. Claiming coins from bazaar or Auction also has a animation.
+2. Just rng drops? No. Claiming coins from bazaar or Auction also has a animation.
 3. Every item animation can be toggled based on your liking (dyes and dragon armours have a common toggle)
 4. The item pops up with a custom sound (sound inspired from subway surfers mystery box opening sound)
 5. A pasted fake drop message OR other players drops doesn’t trigger the animation for you, ONLY YOURS <3
